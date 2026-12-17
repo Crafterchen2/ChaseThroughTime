@@ -664,8 +664,52 @@
         <SubFolders />
         <UnloadedRooms>
           <UnloadedRoom>
-            <Description IsNull="True" />
+            <Description>DemoRoom</Description>
             <Number>1</Number>
+          </UnloadedRoom>
+          <UnloadedRoom>
+            <Description>Title</Description>
+            <Number>2</Number>
+          </UnloadedRoom>
+          <UnloadedRoom>
+            <Description>Lobby</Description>
+            <Number>3</Number>
+          </UnloadedRoom>
+          <UnloadedRoom>
+            <Description xml:space="preserve">Chris Office</Description>
+            <Number>4</Number>
+          </UnloadedRoom>
+          <UnloadedRoom>
+            <Description xml:space="preserve">Teds Office</Description>
+            <Number>5</Number>
+          </UnloadedRoom>
+          <UnloadedRoom>
+            <Description xml:space="preserve">1930 Case</Description>
+            <Number>6</Number>
+          </UnloadedRoom>
+          <UnloadedRoom>
+            <Description xml:space="preserve">Chris Home</Description>
+            <Number>7</Number>
+          </UnloadedRoom>
+          <UnloadedRoom>
+            <Description xml:space="preserve">Chris Couch</Description>
+            <Number>8</Number>
+          </UnloadedRoom>
+          <UnloadedRoom>
+            <Description xml:space="preserve">Mont Alexis Bg</Description>
+            <Number>9</Number>
+          </UnloadedRoom>
+          <UnloadedRoom>
+            <Description xml:space="preserve">Case Notre Dame</Description>
+            <Number>10</Number>
+          </UnloadedRoom>
+          <UnloadedRoom>
+            <Description>Bar</Description>
+            <Number>11</Number>
+          </UnloadedRoom>
+          <UnloadedRoom>
+            <Description xml:space="preserve">Chris Desktop</Description>
+            <Number>12</Number>
           </UnloadedRoom>
         </UnloadedRooms>
       </UnloadedRoomFolder>
