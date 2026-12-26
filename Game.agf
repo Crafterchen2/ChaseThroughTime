@@ -752,10 +752,10 @@
                     <ColorStyle>Default</ColorStyle>
                     <Enabled>True</Enabled>
                     <Font>0</Font>
-                    <Height>19</Height>
+                    <Height>20</Height>
                     <ID>0</ID>
                     <Image>0</Image>
-                    <Left>77</Left>
+                    <Left>85</Left>
                     <Locked>False</Locked>
                     <MouseOverBackgroundColor>0</MouseOverBackgroundColor>
                     <MouseOverBorderColor>0</MouseOverBorderColor>
@@ -773,10 +773,10 @@
                     <ShowBorder>True</ShowBorder>
                     <SolidBackground>True</SolidBackground>
                     <Text>Start</Text>
-                    <TextAlignment>TopCenter</TextAlignment>
+                    <TextAlignment>MiddleCenter</TextAlignment>
                     <TextColor>0</TextColor>
                     <TextOutlineColor>0</TextOutlineColor>
-                    <Top>72</Top>
+                    <Top>110</Top>
                     <Translated>True</Translated>
                     <Visible>True</Visible>
                     <Width>150</Width>
@@ -794,10 +794,10 @@
                     <ColorStyle>Default</ColorStyle>
                     <Enabled>True</Enabled>
                     <Font>0</Font>
-                    <Height>18</Height>
+                    <Height>20</Height>
                     <ID>1</ID>
                     <Image>0</Image>
-                    <Left>77</Left>
+                    <Left>85</Left>
                     <Locked>False</Locked>
                     <MouseOverBackgroundColor>0</MouseOverBackgroundColor>
                     <MouseOverBorderColor>0</MouseOverBorderColor>
@@ -815,13 +815,13 @@
                     <ShowBorder>True</ShowBorder>
                     <SolidBackground>True</SolidBackground>
                     <Text>Quit</Text>
-                    <TextAlignment>TopCenter</TextAlignment>
+                    <TextAlignment>MiddleCenter</TextAlignment>
                     <TextColor>0</TextColor>
                     <TextOutlineColor>0</TextOutlineColor>
-                    <Top>110</Top>
+                    <Top>140</Top>
                     <Translated>True</Translated>
                     <Visible>True</Visible>
-                    <Width>151</Width>
+                    <Width>150</Width>
                     <WrapText>False</WrapText>
                     <ZOrder>1</ZOrder>
                   </GUIButton>
